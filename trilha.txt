@@ -1,0 +1,11 @@
+
+
+[
+  {
+    "tecnologia": "javascript",
+    "nivel": "iniciante",
+    "modulos": ["Sintaxe Básica", "Funções", "DOM"],
+    "desafio": "Crie uma função que receba um array e retorne apenas os números pares.",
+    "certificado_id": "CERT-JS-101"
+  }
+]

@@ -1,0 +1,16 @@
+const fs = require('fs');
+const args = process.argv.slice(2);
+const comando = args[0];
+const parametro = args[1];
+
+const dados = JSON.parse(fs.readFileSync('./src/data/trilhas.json', 'utf8'));
+
+if (comando === 'trilha') {
+  console.log('📌 Trilha encontrada:', dados.filter(d => d.tecnologia === parametro));
+} else if (comando === 'desafio') {
+  console.log('💡 Desafio:', dados[0].desafio);
+} else if (comando === 'certificado') {
+  console.log(`🎓 CERTIFICADO FICTÍCIO: Conquistado por Danielle Costa na trilha ${parametro}`);
+} else {
+  console.log('Comandos disponíveis: trilha <tech>, desafio <tech>, certificado <tech>');
+}
