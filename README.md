@@ -43,7 +43,7 @@ cd geo-explorer
 
 1. Clone o repositório:
    ```bash
-   git clone [https://github.com/seu-usuario/geo-explorer.git](https://github.com/seu-usuario/geo-explorer.git)
+   cd geo-explorer
 
 2.Teste os comandos gerados com o apoio do agente:
 
